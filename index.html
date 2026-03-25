@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+<div id="message" class="hidden">Cake to buy</div>
+<div id="toppingMessage" class="hidden"></div>
+<div id="interactHint" class="hidden">Press F to interact</div>
+<div id="speechBubble" class="hidden">
+  <div class="speech-bubble-inner">
+    Wow, this cake is delicious!
+  </div>
+</div>
+
+<div id="giftBubble" class="hidden">
+  <div class="speech-bubble-inner">
+    <a id="giftLink"
+       href="https://www.amazon.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+      Extra Add-On
+    </a>
+  </div>
+</div>
+
+<div id="spotifyBubble" class="hidden">
+  <div class="speech-bubble-inner">
+    Listen to Music!
+  </div>
+</div>
+
+<div id="mastercardBubble" class="hidden">
+  <div class="speech-bubble-inner">
+    Pay with Mastercard<br>
+  </div>
+</div>
+
+<audio id="songPlayer" src="assets/lily_of_the_valley.mp3"></audio>
+<audio id="songPlayer2" src="assets/The_pool.mp3"></audio>
+<audio id="songPlayer3" src="assets/about_you.mp3"></audio>
+
+<script src="js/input.js"></script>
+<script src="js/girl.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/customer.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
