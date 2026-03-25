@@ -1,7 +1,5 @@
 # 2D-Pizza-Pixel-Game
-# 2D-Pizza-Game
-🍕 Pizza Chef: Birthday Bakery
-
+🍕 Pizza Chef
 A cozy 2D restaurant simulation game where you play as a chef running a pizza shop. Explore the kitchen, prepare pizzas from scratch, serve hungry customers, and earn money to unlock special surprises!
 
 🎮 Game Features:
